@@ -1,4 +1,4 @@
-# FUTURE_CS_01
+# FUTURE_CS
 
 ## Cyber Security Internship
 *Organization:* Future Interns
