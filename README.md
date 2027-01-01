@@ -34,3 +34,18 @@ Tasks and their documentation will be added here as assigned.
 Harsh Salve
 
 *Cyber Security Intern – Future Interns*
+
+## Task 1 – Vulnerability Assessment
+
+- Target: OWASP Juice Shop Public Demo
+- URL: https://demo.owasp-juice.shop/
+- Assessment Type: Passive Browser-Based Assessment
+- Tools: Kali Linux, Firefox Developer Tools
+- Report: FUTURE_CS_01_Vulnerability_Assessment_Report.pdf
+
+### Evidence
+Screenshots of:
+- Security Headers
+- Cookie Analysis
+- WebSocket Connection Error
+- HTTPS Connection
